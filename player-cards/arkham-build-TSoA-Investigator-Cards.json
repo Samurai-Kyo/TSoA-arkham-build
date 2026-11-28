@@ -6,11 +6,11 @@
     "author": "Kyo",
     "language": "en",
     "external_link": "",
-    "banner_url": "https://Samurai-Kyo.github.io/arkhamdb-cards/TSoA-Investigator-Expansion/banner.png",
+    "banner_url": "https://samurai-kyo.github.io/TSoA-arkham-build/banner.png",
     "types": ["player_cards", "investigators"],
     "date_release": "2025-11-12T00:00:00.000Z",
     "status": "final",
-    "date_updated": "2026-11-27T00:00:00.000Z",
+    "date_updated": "2026-11-28T00:00:00.000Z",
     "generator": "AD 1.5, AHLCG plugin 9.0, Strange Eons 3.4a3"
   },
   "data": {
@@ -41,46 +41,53 @@
           },
           {
             "name": "Hojo's Rank",
-            "complex_select": {
-              "Default": {
-                "faction": ["rogue"],
+            "id": "hojos-rank",
+            "faction": ["rogue"],
+            "option_select": [
+              {
+                "id": "exp-0plus",
+                "name": "Exp: 0+",
                 "level": {
                   "min": 0,
                   "max": 0
                 }
               },
-              "Exp: 8+": {
-                "faction": ["rogue"],
+              {
+                "id": "exp-8plus",
+                "name": "Exp: 8+",
                 "level": {
                   "min": 0,
                   "max": 1
                 }
               },
-              "Exp: 16+": {
-                "faction": ["rogue"],
+              {
+                "id": "exp-16plus",
+                "name": "Exp: 16+",
                 "level": {
                   "min": 0,
                   "max": 2
                 }
               },
-              "Exp: 24+": {
-                "faction": ["rogue"],
+              {
+                "id": "exp-24plus",
+                "name": "Exp: 24+",
                 "level": {
                   "min": 0,
                   "max": 3
                 }
               },
-              "Exp: 32+": {
-                "faction": ["rogue"],
+              {
+                "id": "exp-32plus",
+                "name": "Exp: 32+",
                 "level": {
                   "min": 0,
                   "max": 4
                 }
               }
-            }
+            ]
           }
         ],
-        "deck_requirements": "size:30, card:40002, card:40004, random:subtype:basicweakness",
+        "deck_requirements": "size:30, card:TSoA-Expansion-002, card:TSoA-Expansion-004, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "guardian",
         "flavor": "",
@@ -97,7 +104,7 @@
         "skill_intellect": 3,
         "skill_willpower": 4,
         "subname": "The Underdog",
-        "text": "[reaction] When you initiate a [combat] test, spend 1 resource: Add your [agility] value to your skill value for this attack. If you succeed by 1 or more, gain 1 resource. If you succeed by 3 or more, gain 1 additional resource. (Limit 1 additional resource per round.)\n\n[eldersign] effect: +1. If the resolution of this test defeats an enemy; gain 1 resource.",
+        "text": "[reaction] When you initiate a [combat] test, spend 1 resource: Add your [agility] value to your skill value for this attack. If you succeed by 1 or more, gain 1 resource. If you succeed by 3 or more, gain 1 additional resource. (Limit 1 additional resource per round.)\n\n[elder_sign] effect: +1. If the resolution of this test defeats an enemy; gain 1 resource.",
         "traits": "Philanthropist. Criminal.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40001.jpg",
@@ -141,7 +148,7 @@
             "limit": 5
           }
         ],
-        "deck_requirements": "size:30, card:40006, card:40007, card:40008, card:40009, card:40010, random:subtype:basicweakness",
+        "deck_requirements": "size:30, card:TSoA-Expansion-006, card:TSoA-Expansion-007, card:TSoA-Expansion-008, card:TSoA-Expansion-009, card:TSoA-Expansion-010, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "seeker",
         "flavor": "",
@@ -158,7 +165,7 @@
         "skill_intellect": 4,
         "skill_willpower": 3,
         "subname": "The Reformer",
-        "text": "Your cards with the <b><i>Favor</i></b> trait gain the <b><i>Insight</i></b> trait.\n\n<b>Forced</b> At the start of the round, flip all of your Policy cards to their <b><i>Pending</i></b> side. Flip your Policy card that has been on its <i><b>Pending</b></i> side the longest to its <b><i>Enacted</i></b> side.\n\n[eldersign] effect: +1. After this test ends, you may flip 1 of your Policy cards to its <b><i>Enacted</i></b> side.",
+        "text": "Your cards with the <b><i>Favor</i></b> trait gain the <b><i>Insight</i></b> trait.\n\n<b>Forced</b> At the start of the round, flip all of your Policy cards to their <b><i>Pending</i></b> side. Flip your Policy card that has been on its <i><b>Pending</b></i> side the longest to its <b><i>Enacted</i></b> side.\n\n[elder_sign] effect: +1. After this test ends, you may flip 1 of your Policy cards to its <b><i>Enacted</i></b> side.",
         "traits": "Philanthropist. Civic.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40005.jpg",
@@ -187,7 +194,7 @@
             }
           }
         ],
-        "deck_requirements": "size:30, card:40012, card:40013, random:subtype:basicweakness",
+        "deck_requirements": "size:30, card:TSoA-Expansion-012, card:TSoA-Expansion-013, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "rogue",
         "flavor": "You didn't get that from me.",
@@ -204,7 +211,7 @@
         "skill_intellect": 3,
         "skill_willpower": 2,
         "subname": "The Black Market Dealer",
-        "text": "Handlocked.\n[reaction] When you play the left most non-signature card in your hand: Reduce the cost of that card by 1 for every 3 other cards in your hand. (Limit once per round.)\n\n[eldersign] effect: +1, if you succeed; draw a card and you may move a card in your hand up to 3 positions to the left or right.",
+        "text": "Handlocked.\n[reaction] When you play the left most non-signature card in your hand: Reduce the cost of that card by 1 for every 3 other cards in your hand. (Limit once per round.)\n\n[elder_sign] effect: +1, if you succeed; draw a card and you may move a card in your hand up to 3 positions to the left or right.",
         "traits": "Criminal. Mafia.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40011.jpg",
@@ -241,7 +248,7 @@
             }
           }
         ],
-        "deck_requirements": "size:30, card:40015, card:40016, random:subtype:basicweakness",
+        "deck_requirements": "size:30, card:TSoA-Expansion-015, card:TSoA-Expansion-016, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "mystic",
         "flavor": "\"Another day, another world ending event.\"",
@@ -258,7 +265,7 @@
         "skill_intellect": 3,
         "skill_willpower": 5,
         "subname": "The Reborn",
-        "text": "[reaction] After you commit a card to a skill test on a scenario card: The commited card gains [wild]. If this test is successful, draw 1 card. If another investigator succeeded this test by 2 or more, they draw 1 card. (Limit once per phase.)\n\n[eldersign] effect: +1. You may heal 1 horror from an investigator at your location.",
+        "text": "[reaction] After you commit a card to a skill test on a scenario card: The commited card gains [wild]. If this test is successful, draw 1 card. If another investigator succeeded this test by 2 or more, they draw 1 card. (Limit once per phase.)\n\n[elder_sign] effect: +1. You may heal 1 horror from an investigator at your location.",
         "traits": "Chosen. Drifter.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40014.jpg",
@@ -267,7 +274,7 @@
         "back_thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40014b-thumb.jpg"
       },
       {
-        "back_flavor": "The people around Alma always met gruesome fates. As an orphan, whenever she grew close to others, they suffered. As she got older, she realized she was the source of their misfortune---and their deaths. Distraught, she wandered into the depths of Arkham, where she found them: people who didn't care that she was a cursed existence, because they were already damned. She stood up for these kindred souls, who had been left for dead. Together, with new purpose, they would resist the fate forced upon them. She would stand vigil over the Damned as they rewrote their fate.",
+        "back_flavor": "The people around Alma always met gruesome fates. As an orphan, whenever she grew close to others, they suffered. As she got older, she realized she was the source of their misfortune... And their deaths. Distraught, she wandered into the depths of Arkham, where she found them: people who didn't care that she was a cursed existence, because they were already damned. She stood up for these kindred souls, who had been left for dead. Together, with new purpose, they would resist the fate forced upon them. She would stand vigil over the Damned as they rewrote their fate.",
         "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Survivor cards ([survivor]) level 0-3, <b><i>Ally</i></b> cards level 0-5, Neutral cards level 0-5, and up to 10 other Guardian cards ([guardian]) level 0.\n<b>Deckbuilding Requirements</b> (do not count toward deck size)</b>: Vagrant Messenger, Inevitable Fate, 1 random basic weakness.",
         "code": "TSoA-Expansion-017",
         "deck_limit": 1,
@@ -302,7 +309,7 @@
             "limit": 10
           }
         ],
-        "deck_requirements": "size:30,card:40018, card:40019, random:subtype:basicweakness",
+        "deck_requirements": "size:30, card:TSoA-Expansion-018, card:TSoA-Expansion-019, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "survivor",
         "flavor": "",
@@ -319,7 +326,7 @@
         "skill_intellect": 4,
         "skill_willpower": 3,
         "subname": "The Vigil",
-        "text": "Reduce the cost of the first non-unique <b><i>Ally</i></b> you play each round by 1. You have an additional ally slot that can only be used to hold non-unique allies.\n\nOther investigators at your location and connecting locations may use your <b><i>Ally</i></b> assets to:\n\n-  Assign damage and/or horror.\n\n-  If ready, use a [action], [free], or [reaction] ability as if they controlled it, then exhaust it.\n[eldersign]: +1. You may heal 1 damage or 1 horror from an <b><i>Ally</i></b> asset at your location.",
+        "text": "Reduce the cost of the first non-unique <b><i>Ally</i></b> you play each round by 1. You have an additional ally slot that can only be used to hold non-unique allies.\n\nOther investigators at your location and connecting locations may use your <b><i>Ally</i></b> assets to:\n\n-  Assign damage and/or horror.\n\n-  If ready, use a [action], [free], or [reaction] ability as if they controlled it, then exhaust it.\n[elder_sign]: +1. You may heal 1 damage or 1 horror from an <b><i>Ally</i></b> asset at your location.",
         "traits": "Cursed. Abandoned.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40017.jpg",
@@ -328,7 +335,7 @@
         "back_thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40017b-thumb.jpg"
       },
       {
-        "back_flavor": "At the Clover Club, Amelia pours drinks for the weary of Arkham. The gamblers, drifters, and lost souls come for whiskey and respite, but some bring whispers of things unseen.\n\nAs a child, she watched the sea writhe with shapes too vast to be real. Her father vanished there when they crossed the sea. Now, in the club\u2019s dim glow, stories of such shapes creep into the sailors ramblings. And at night, she hears a voice off the horizon, whispering her name.",
+        "back_flavor": "At the Clover Club, Amelia pours drinks for the weary of Arkham. The gamblers, drifters, and lost souls come for whiskey and respite, but some bring whispers of things unseen.\n\nAs a child, she watched the sea writhe with shapes too vast to be real. Her father vanished there when they crossed the sea. Now, in the club's dim glow, stories of such shapes creep into the sailors ramblings. And at night, she hears a voice off the horizon, whispering her name.",
         "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Guardian cards ([guardian]) level 0-5, <b><i>Spirit</i></b> cards level 0-3, Neutral cards level 0-5.\n<b>Deckbuilding Requirements</b> (do not count toward deck size)</b>: \"Drinks on me!\", Alone in the World, 1 random basic weakness.",
         "code": "TSoA-Expansion-020",
         "deck_limit": 1,
@@ -355,7 +362,7 @@
             }
           }
         ],
-        "deck_requirements": "size:30, card:40021, card:40022, random:subtype:basicweakness",
+        "deck_requirements": "size:30, card:TSoA-Expansion-021, card:TSoA-Expansion-022, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "guardian",
         "flavor": "",
@@ -372,7 +379,7 @@
         "skill_intellect": 2,
         "skill_willpower": 4,
         "subname": "The Bartender",
-        "text": "Investigators at your location can play an event card beneath Amelia Barrett as if it were in their hand, reducing its resource cost by 1.\n[reaction] After 1 or more damage/horror is assigned to player card at your location and there are less than 3 cards beneath this card: Search the top 5 cards of your deck for a <b><i>Spirit</i></b> event and place it beneath this card. Shuffle your deck. (Limit once per round.)\n\n[eldersign] +1. You may shuffle a <b><i>Spirit</i></b> event from your discard pile into your deck.",
+        "text": "Investigators at your location can play an event card beneath Amelia Barrett as if it were in their hand, reducing its resource cost by 1.\n[reaction] After 1 or more damage/horror is assigned to player card at your location and there are less than 3 cards beneath this card: Search the top 5 cards of your deck for a <b><i>Spirit</i></b> event and place it beneath this card. Shuffle your deck. (Limit once per round.)\n\n[elder_sign] +1. You may shuffle a <b><i>Spirit</i></b> event from your discard pile into your deck.",
         "traits": "Criminal. Medic.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40020.jpg",
@@ -381,7 +388,7 @@
         "back_thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40020b-thumb.jpg"
       },
       {
-        "back_flavor": "Elise, an traveler from England, fled the constraints of her bourgeois Parisian family to chase the world\u2019s mysteries. With camera in hand and album full of wonders, she wandered from Cairo to Kolkata, chasing whispers ranging from the fanatical to the arcane. Her travels brought her to the foggy shores of Innsmouth, Massachusetts. Drawn by rumors of mysterious sightings and ancient ruins, Elise expected only photographs and ghost stories\u2014until she found more than just rumors waiting for her. Her endless curiosity dissuades the cautious and attracts the dangerous as she ventures into the unknown.",
+        "back_flavor": "Elise, an traveler from England, fled the constraints of her bourgeois Parisian family to chase the world's mysteries. With camera in hand and album full of wonders, she wandered from Cairo to Kolkata, chasing whispers ranging from the fanatical to the arcane. Her travels brought her to the foggy shores of Innsmouth, Massachusetts. Drawn by rumors of mysterious sightings and ancient ruins, Elise expected only photographs and ghost stories, until she found more than just rumors waiting for her. Her endless curiosity dissuades the cautious and attracts the dangerous as she ventures into the unknown.",
         "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Seeker cards ([seeker]) level 0-5, cards with \"cards with \"in your discard\" or \"from your discard\" level 0-2, Neutral cards level 0-5, and up to 5 other Rogue cards ([rogue]) level 0.\n<b>Deckbuilding Requirements</b> (do not count toward deck size)</b>: Photo Album, 3 copies of A Sight to See, A World Of Solitude, 1 random basic weakness.\n<b>Additional Setup</b>: You begin each game with 3 copies of A Sight to See set aside, out of play.",
         "code": "TSoA-Expansion-023",
         "deck_limit": 1,
@@ -401,27 +408,29 @@
             }
           },
           {
-            "faction": ["survivor", "rogue"],
-            "tag": ["iv"],
-            "text": ["[Ii]nvestigate"],
-            "type": ["event"],
+            "buildql_query": "text = \"in your discard\"",
             "level": {
               "min": 0,
               "max": 2
             }
           },
           {
-            "faction": ["survivor", "rogue"],
-            "tag": ["dc"],
-            "text": ["[Dd]iscover"],
-            "type": ["event"],
+            "buildql_query": "text = \"from your discard\"",
             "level": {
               "min": 0,
               "max": 2
             }
+          },
+          {
+            "faction": ["rogue"],
+            "level": {
+              "min": 0,
+              "max": 0
+            },
+            "limit": 5
           }
         ],
-        "deck_requirements": "size:30, card:40024, card:40025, card:40026, random:subtype:basicweakness",
+        "deck_requirements": "size:30, card:TSoA-Expansion-024, card:TSoA-Expansion-025, card:TSoA-Expansion-026, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "seeker",
         "flavor": "\"There is a whole world out there waiting to be discovered.\"",
@@ -438,7 +447,7 @@
         "skill_intellect": 4,
         "skill_willpower": 3,
         "subname": "The Tourist",
-        "text": "[reaction] When you draw a non-weakness card from your deck, before resolving any of its effects, discard it: Add one of your set-aside A Sight to See events to your hand. (Limit once per round.)\n[eldersign] effect: +1. You may move a clue from a connecting location to your location, or vice versa.",
+        "text": "[reaction] When you draw a non-weakness card from your deck, before resolving any of its effects, discard it: Add one of your set-aside A Sight to See events to your hand. (Limit once per round.)\n[elder_sign] effect: +1. You may move a clue from a connecting location to your location, or vice versa.",
         "traits": "Wayfarer.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40023.jpg",
@@ -447,11 +456,35 @@
         "back_thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40023b-thumb.jpg"
       },
       {
-        "back_flavor": "Growing up on the streets of Armenia, Armen Seropian was surrounded by risk at every turn. While others hesitated, he gambled everything just to see another tomorrow. However, when the Soviets invaded, even Armen recognized a risk too great to take and fled to America. There, he built a reputation as an unmatched gambler, eventually catching the attention of The Syndicate\u2014a powerful, shadowy organization. Forced into what could have been the last game of his life, Armen narrowly won and escaped with his life. But his victory was short-lived. The Syndicate does not lose, and Armen could never truly be allowed to win. Now, he is a marked man, for no can be that lucky. Right?",
+        "back_flavor": "Growing up on the streets of Armenia, Armen Seropian was surrounded by risk at every turn. While others hesitated, he gambled everything just to see another tomorrow. However, when the Soviets invaded, even Armen recognized a risk too great to take and fled to America. There, he built a reputation as an unmatched gambler, eventually catching the attention of The Syndicate, a powerful, shadowy organization. Forced into what could have been the last game of his life, Armen narrowly won and escaped with his life. But his victory was short-lived. The Syndicate does not lose, and Armen could never truly be allowed to win. Now, he is a marked man, for no can be that lucky. Right?",
         "back_text": "<b>Deck Size</b>: 30\n<b>Deckbuilding Options</b>: Rogue cards ([rogue]) level 0-5, Neutral cards 0-5, events and/or skills that \"gain resources\" and/or \"succeed/s by X or more\" level 0-3.\n<b>Deckbuilding Requirements</b> (do not count toward deck size)</b>: House Rules, Cheating Accusations, 1 random basic weakness.",
         "code": "TSoA-Expansion-027",
-        "deck_options": ["FIXME"],
-        "deck_requirements": "FIXME",
+        "deck_limit": 1,
+        "deck_options": [
+          {
+            "faction": ["rogue"],
+            "level": {
+              "min": 0,
+              "max": 5
+            }
+          },
+          {
+            "faction": ["neutral"],
+            "level": {
+              "min": 0,
+              "max": 5
+            }
+          },
+          {
+            "text": ["[Gg]ain.*esource", "succ.*[0-9] or more"],
+            "level": {
+              "min": 0,
+              "max": 3
+            },
+            "type": ["event", "skill"]
+          }
+        ],
+        "deck_requirements": "size:30, card:TSoA-Expansion-028, card:TSoA-Expansion-029, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "rogue",
         "flavor": "\"All in.\" \"Sir...You haven't looked\nat your cards yet.\" \"All in.\"",
@@ -461,14 +494,14 @@
         "name": "Armen Seropian",
         "pack_code": "TSoA_Investigators",
         "position": 27,
-        "quantity": 2,
+        "quantity": 1,
         "sanity": 6,
         "skill_agility": 3,
         "skill_combat": 3,
         "skill_intellect": 4,
         "skill_willpower": 2,
         "subname": "The Gambler",
-        "text": "Playing cards and triggering abilities that can cause you to gain resources ignore attacks of opportunity.\n[reaction] When you gain at least 2 resources: Either... (Limit once per phase.)\n\n-  Gain 1 resource.\n\n-  You get +2 skill value for the next test you perform this round. If you succeed, draw 1 card. If you fail, lose 1 resource.\n\n[eldersign] effect: +1. If you succeed by 2 or more, gain 2 resources.",
+        "text": "Playing cards and triggering abilities that can cause you to gain resources ignore attacks of opportunity.\n[reaction] When you gain at least 2 resources: Either... (Limit once per phase.)\n\n-  Gain 1 resource.\n\n-  You get +2 skill value for the next test you perform this round. If you succeed, draw 1 card. If you fail, lose 1 resource.\n\n[elder_sign] effect: +1. If you succeed by 2 or more, gain 2 resources.",
         "traits": "Criminal. Socialite.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40027.jpg",
@@ -477,9 +510,9 @@
         "back_thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40027b-thumb.jpg"
       },
       {
-        "back_flavor": "File #56\u2013X\nSubject Class: Yellow\nReal Identity: Unknown \nLast Known Location: Arkham, Massachusetts\n\nDescription: Subject #56\u2013X (hereinafter \"John Smith\") is a person of approximately 182.88cm in height. At all times, subject wears a traditional western suit and defective wristwatch. All other features vary by report, including perceived age, gender, and nationality.\n\nParadimensional Capabilities: John Smith changes their appearance over time, making tracking difficult. Reports of temporal distortions resulting in relocation of nearby personal. Subject avoids contact with the organization.\n\nApproach Procedure: Exercise extreme caution regarding potential paradimensional disturbances.",
+        "back_flavor": "File #56-X\nSubject Class: Yellow\nReal Identity: Unknown \nLast Known Location: Arkham, Massachusetts\n\nDescription: Subject #56-X (hereinafter \"John Smith\") is a person of approximately 182.88cm in height. At all times, subject wears a traditional western suit and defective wristwatch. All other features vary by report, including perceived age, gender, and nationality.\n\nParadimensional Capabilities: John Smith changes their appearance over time, making tracking difficult. Reports of temporal distortions resulting in relocation of nearby personal. Subject avoids contact with the organization.\n\nApproach Procedure: Exercise extreme caution regarding potential paradimensional disturbances.",
         "back_text": "<b>Deck Size</b>: 30\n<b>Deckbuilding Options</b>: Mystic cards ([mystic]) level 0-5, Neutral cards level 0-5, cards with \"Encounter\" and/or \"Treachery\" level 0-3.\n<b>Deckbuilding Requirements</b> (do not count toward deck size)</b>: Out of sight, 2 copies of Without a Trace, 2 copies of Fading Existence, Existential Overload, 1 random basic weakness.\n<b>Additional Setup</b>: You begin each game with 2 copies of Without a Trace and 2 copies of Fading Existence set aside, out of play.",
-        "code": "TSoA-Expansion-034",
+        "code": "TSoA-Expansion-030",
         "deck_limit": 1,
         "deck_options": [
           {
@@ -497,23 +530,21 @@
             }
           },
           {
-            "text": ["[Ee]ncounter"],
-            "tag": ["enc"],
+            "buildql_query": "text = \"encounter\"",
             "level": {
               "min": 0,
               "max": 3
             }
           },
           {
-            "text": ["[Tt]reachery"],
-            "tag": ["trc"],
+            "buildql_query": "text = \"treachery\"",
             "level": {
               "min": 0,
               "max": 3
             }
           }
         ],
-        "deck_requirements": "size:30, card:40031, card:40032, card:40033, card:40034, random:subtype:basicweakness",
+        "deck_requirements": "size:30, card:TSoA-Expansion-031, card:TSoA-Expansion-032, card:TSoA-Expansion-033, card:TSoA-Expansion-034, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "mystic",
         "flavor": "\"Who, them? They've been\nhere the whole time.\"",
@@ -530,7 +561,7 @@
         "skill_intellect": 2,
         "skill_willpower": 5,
         "subname": "[REDACTED]",
-        "text": "Reduce the difficulty of skill tests you perform while resolving revelation abilities on encounter cards by 1.\n\n[reaction] When a player card causes you draw a non-weakness encounter card: Cancel all of that card's effects and place it on the bottom of the encounter deck. Then, draw another card from the top of the encounter deck. (Limit once per round.)\n[eldersign]: +1. Place 1 resource on Out of Sight as a fragment.",
+        "text": "Reduce the difficulty of skill tests you perform while resolving revelation abilities on encounter cards by 1.\n\n[reaction] When a player card causes you draw a non-weakness encounter card: Cancel all of that card's effects and place it on the bottom of the encounter deck. Then, draw another card from the top of the encounter deck. (Limit once per round.)\n[elder_sign]: +1. Place 1 resource on Out of Sight as a fragment.",
         "traits": "[REDACTED]. Civic.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40034.jpg",
@@ -539,11 +570,71 @@
         "back_thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40034b-thumb.jpg"
       },
       {
-        "back_flavor": "From boyhood, Elijah Simmons dreamed in impossible colors\u2014of lost cities, whispering gods, and skies that bent the stars. His tales made others laugh, but he always knew they were more than dreams. In retirement, drawn to quiet Kingsport, sleep became stranger still. Now he meets other Elijahs\u2014older, broken, waiting. They wear different faces, but speak with one voice: \u201cStop what\u2019s coming, or you\u2019ll join us. Another echo in the dream.\u201d Haunted and unsure, Elijah wakes each night with their warning. With the wisdom of a thousand voices, he must tell his own story.",
+        "back_flavor": "From boyhood, Elijah Simmons dreamed in impossible colors, of lost cities, whispering gods, and skies that bent the stars. His tales made others laugh, but he always knew they were more than dreams. In retirement, drawn to quiet Kingsport, sleep became stranger still. Now he meets other Elijahs, older, broken, waiting. They wear different faces, but speak with one voice: \"Stop what’s coming, or you’ll join us. Another echo in the dream.\" Haunted, Elijah wakes each night with their warning. With the wisdom of a thousand voices, he must tell his own story.",
         "back_text": "<b>Deck Size</b>: 30\n<b>Trait Choice</b>: At deck creation, choose up to 2: <b><i>Insight</i></b>, <b><i>Spell</i></b>, or <b><i>Trick</i></b>. If you choose 2, gain +5 Deck Size.\n<b>Deckbuilding Options</b>: Survivor cards ([survivor]) level 0-3, Neutral cards level 0-5, cards, and up to 15 other events of your chosen trait(s) 0-3.\n<b>Deckbuilding Requirements</b> (do not count toward deck size)</b>: 1 [per_investigator] copies of The Best of Times, The Worst of Times, 1 random basic weakness.\n<b>Deckbuilding Restrictions</b>: You begin each game with 1 [per_investigator] copies of The Best of Times set aside, out of play. When the first investigation phase of the game begins: Shuffle 1 copy of The Best of Times into each players deck. They are considered the owner of the card for the scenario.",
         "code": "TSoA-Expansion-035",
-        "deck_options": ["FIXME"],
-        "deck_requirements": "FIXME",
+        "deck_limit": 1,
+        "deck_options": [
+          {
+            "faction": ["survivor"],
+            "level": {
+              "min": 0,
+              "max": 3
+            }
+          },
+          {
+            "faction": ["neutral"],
+            "level": {
+              "min": 0,
+              "max": 5
+            }
+          },
+          {
+            "name": "Trait Choice",
+            "level": {
+              "min": 0,
+              "max": 3
+            },
+            "limit": 15,
+            "type": ["event"],
+            "option_select": [
+              {
+                "id": "insight_Simmons",
+                "name": "Insight",
+                "trait": ["insight"]
+              },
+              {
+                "id": "spell_Simmons",
+                "name": "Spell",
+                "trait": ["spell"]
+              },
+              {
+                "id": "trick`_Simmons`",
+                "name": "Trick",
+                "trait": ["trick"]
+              },
+              {
+                "id": "insight-spell_Simmons",
+                "name": "Insight and Spell",
+                "trait": ["insight", "spell"],
+                "size": 5
+              },
+              {
+                "id": "insight-trick_Simmons",
+                "name": "Insight and Trick",
+                "trait": ["insight", "trick"],
+                "size": 5
+              },
+              {
+                "id": "spell-trick_Simmons",
+                "name": "Spell and Trick",
+                "trait": ["spell", "trick"],
+                "size": 5
+              }
+            ]
+          }
+        ],
+        "deck_requirements": "size:30, card:TSoA-Expansion-037, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "survivor",
         "flavor": "\"Now this takes me back.\"",
@@ -553,14 +644,14 @@
         "name": "\"Old Man\" Simmons",
         "pack_code": "TSoA_Investigators",
         "position": 35,
-        "quantity": 2,
+        "quantity": 1,
         "sanity": 8,
         "skill_agility": 3,
         "skill_combat": 3,
         "skill_intellect": 3,
         "skill_willpower": 3,
         "subname": "The Storyteller",
-        "text": "Your event cards that <b>Fight</b>, <b>Investigate</b>, or <b>Evade</b> gain <b>Parley</b> while there is an enemy at your location.\n[free] While performing a skill test during the resolution of an event: Commit a skill from the discard pile of an investigator who resolved an event this round. After this test ends, shuffle the chosen skill into the owners deck. (Limit once per round.)\n\n[eldersign] effect: +1. After this test ends, you may return a skill card you committed to this skill test to it's owners hand (do not shuffle it into their deck).",
+        "text": "Your event cards that <b>Fight</b>, <b>Investigate</b>, or <b>Evade</b> gain <b>Parley</b> while there is an enemy at your location.\n[free] While performing a skill test during the resolution of an event: Commit a skill from the discard pile of an investigator who resolved an event this round. After this test ends, shuffle the chosen skill into the owners deck. (Limit once per round.)\n\n[elder_sign] effect: +1. After this test ends, you may return a skill card you committed to this skill test to it's owners hand (do not shuffle it into their deck).",
         "traits": "Civic. Dreamer.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40035.jpg",
@@ -569,7 +660,7 @@
         "back_thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40035b-thumb.jpg"
       },
       {
-        "back_flavor": "Across the underworld, Wick name is whispered in feared as the Syndicate's enforcer\u2014taking lives across the globe. Orphaned as a child, he was raised by the Syndicate to kill without mercy. It's said he once silenced an entire gang in a single night. When his wife, the only light in his cursed life, died mysteriously, he found a trail of strange signs and eldritch horrors. Armed with years of deadly experiences, Wick hunts cultists, monsters, and cosmic horrors alike, following the trail to it's source.",
+        "back_flavor": "Across the underworld, Wick name is whispered in feared as the Syndicate's enforcer, taking lives across the globe. Orphaned as a child, he was raised by the Syndicate to kill without mercy. It's said he once silenced an entire gang in a single night. When his wife, the only light in his cursed life, died mysteriously, he found a trail of strange signs and eldritch horrors. Armed with years of deadly experiences, Wick hunts cultists, monsters, and cosmic horrors alike, following the trail to it's source.",
         "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Rogue cards ([rogue]) 0-3, <b><i>Firearm</i></b> cards level 0-4, <b><i>Tactic</i></b> cards level 0-2, Neutral cards level 0-5, up to 5 other Survivor cards ([survivor]) level 0.\n<b>Deckbuilding Requirements</hdr> (do not count toward deck size)<hdr></b>: Marked for Death, Abandoned by God, 1 random basic weakness.\n<b>Deckbuilding Restrictions</b>: No <b><i>Blessed</i></b> and/or <b><i>Fortune</i></b> cards.",
         "code": "TSoA-Expansion-038",
         "deck_limit": 1,
@@ -615,7 +706,7 @@
             "limit": 5
           }
         ],
-        "deck_requirements": "size:30, card:40040, card:40041, random:subtype:basicweakness",
+        "deck_requirements": "size:30, card:TSoA-Expansion-040, card:TSoA-Expansion-041, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "rogue",
         "flavor": "",
@@ -624,7 +715,7 @@
         "is_unique": true,
         "name": "John Wick ",
         "pack_code": "TSoA_Investigators",
-        "position": 39,
+        "position": 38,
         "quantity": 1,
         "sanity": 6,
         "skill_agility": 3,
@@ -632,7 +723,7 @@
         "skill_intellect": 2,
         "skill_willpower": 2,
         "subname": "The Hunter",
-        "text": "[reaction] When you play a <b><i>Tactic</i></b> or <b><i>Trick</i></b> event: Reduce it's cost by 1. Then, you may resolve a [action] ability on a <b><i>Firearm</i></b> asset you control. (Limit once per round.)\n\n[eldersign]: +1. If you succeed by 2 or more, ready a <b><i>Firearm</i></b> you control. If you succeed by 4 or more, draw 1 card.",
+        "text": "[reaction] When you play a <b><i>Tactic</i></b> or <b><i>Trick</i></b> event: Reduce it's cost by 1. Then, you may resolve a [action] ability on a <b><i>Firearm</i></b> asset you control. (Limit once per round.)\n\n[elder_sign]: +1. If you succeed by 2 or more, ready a <b><i>Firearm</i></b> you control. If you succeed by 4 or more, draw 1 card.",
         "traits": "Criminal. Hunter.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40038.jpg",
@@ -641,7 +732,7 @@
         "back_thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40038b-thumb.jpg"
       },
       {
-        "back_flavor": "For Wick, his wife was the only light in his life. After her mysterious death, he followed the bloody trail to the door of his own employer. The Syndicate's sudden betrayal was shocking-until Wick uncovers the truth. His wife\u2019s death was no accident, but a failed ritual by a hidden cult festering within the Syndicate. Once their deadliest weapon, he's now their most hunted prey. The underworld turns against him, contracts placed on his head, allies vanish like smoke. Yet Wick moves through the shadows, a ghost of vengeance, hunting the traitors. Every step bringing him closer to where his revenge awaits, and madness whispers his name.",
+        "back_flavor": "For Wick, his wife was the only light in his life. After her mysterious death, he followed the bloody trail to the door of his own employer. The Syndicate's sudden betrayal was shocking, until Wick uncovers the truth. His wife's death was no accident, but a failed ritual by a hidden cult festering within the Syndicate. Once their deadliest weapon, he's now their most hunted prey. The underworld turns against him, contracts placed on his head, allies vanish like smoke. Yet Wick moves through the shadows, a ghost of vengeance, hunting the traitors. Every step bringing him closer to where his revenge awaits, and madness whispers his name.",
         "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Survivor cards ([survivor]) 0-3, <b><i>Firearm</i></b> cards level 0-4, <b><i>Tactic</i></b> cards level 0-2, Neutral cards level 0-5, up to 5 other Rogue cards ([rogue]) level 0.\n<b>Deckbuilding Requirements</hdr> (do not count toward deck size)<hdr></b>: Marked for Death, Abandoned by God, 1 random basic weakness.\n<b>Deckbuilding Restrictions</b>: No <b><i>Criminal</i></b> Cards.",
         "code": "TSoA-Expansion-039",
         "deck_limit": 1,
@@ -687,7 +778,7 @@
             "limit": 5
           }
         ],
-        "deck_requirements": "size:30, card:40040, card:40041, random:subtype:basicweakness",
+        "deck_requirements": "size:30, card:TSoA-Expansion-040, card:TSoA-Expansion-041, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "survivor",
         "flavor": "",
@@ -696,7 +787,7 @@
         "is_unique": true,
         "name": "John Wick",
         "pack_code": "TSoA_Investigators",
-        "position": 39,
+        "position": 38,
         "quantity": 1,
         "sanity": 6,
         "skill_agility": 3,
@@ -704,7 +795,7 @@
         "skill_intellect": 2,
         "skill_willpower": 2,
         "subname": "The Hunted",
-        "text": "[action] abilities that spend all remaining ammo on a <b><i>Firearm</i></b> asset you control deal +1 damage.\n[reaction] After you defeat an enemy without using an ability on a <b><i>Firearm</i></b> asset: Choose a <b><i>Firearm</i></b> asset in your discard pile. Either add it to your hand or play it. (Limit once per round.)\n\n[eldersign]: +1. After this test ends, you may replenish 1 use on a <b><i>Firearm</i></b> asset you control.",
+        "text": "[action] abilities that spend all remaining ammo on a <b><i>Firearm</i></b> asset you control deal +1 damage.\n[reaction] After you defeat an enemy without using an ability on a <b><i>Firearm</i></b> asset: Choose a <b><i>Firearm</i></b> asset in your discard pile. Either add it to your hand or play it. (Limit once per round.)\n\n[elder_sign]: +1. After this test ends, you may replenish 1 use on a <b><i>Firearm</i></b> asset you control.",
         "traits": "Criminal. Drifter.",
         "type_code": "investigator",
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40039.jpg",
@@ -724,7 +815,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 2,
         "quantity": 1,
-        "restrictions": "investigator:40001",
+        "restrictions": "investigator:TSoA-Expansion-001",
         "skill_agility": 1,
         "skill_combat": 1,
         "skill_wild": 1,
@@ -749,7 +840,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 3,
         "quantity": 1,
-        "restrictions": "investigator:40001",
+        "restrictions": "investigator:TSoA-Expansion-001",
         "text": "Bonded (Burning Ambition). This card cannot leave play.\nYou get +1 [agility].\n\n[reaction] After you succeed a skill test by 3 or more, exhaust Rite of Passage: Play an event card from your hand (<i>paying its cost</i>).",
         "traits": "Connection. Illicit.",
         "type_code": "asset",
@@ -768,7 +859,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 4,
         "quantity": 1,
-        "restrictions": "investigator:40001",
+        "restrictions": "investigator:TSoA-Expansion-001",
         "subtype_code": "weakness",
         "text": "<b>Revelation</b> Put Occupational Hazard into play in your threat area.\n<b>Forced</b> At the end of your turn take 1 damage. If an ally is defeated this way, take 1 horror and discard Occupational Hazard.",
         "traits": "Blunder.",
@@ -788,7 +879,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 6,
         "quantity": 1,
-        "restrictions": "investigator:40005",
+        "restrictions": "investigator:TSoA-Expansion-005",
         "subname": "Delegation",
         "text": "Permanent. Chiaki Asami deck only.\n[reaction] When you would discover 1 or more clues at your location, exhaust this card: Another investigator discovers that many clues at their location instead.\n\n[free] During your turn, if you played a <b><i>Insight</i></b> event this round, exhaust this card: Take an <b>Investigate</b> action.",
         "traits": "Enacted.",
@@ -809,7 +900,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 7,
         "quantity": 1,
-        "restrictions": "investigator:40005",
+        "restrictions": "investigator:TSoA-Expansion-005",
         "subname": "Open Door",
         "text": "Permanent. Chiaki Asami deck only.\n[reaction] When an investigator at your location would play an <b><i>Insight</i></b> or <b><i>Favor</i></b> card during their turn, exhaust this card: It gains fast.\n\n[free] During your turn, exhaust this card: Draw 1 card.",
         "traits": "Enacted.",
@@ -830,7 +921,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 8,
         "quantity": 1,
-        "restrictions": "investigator:40005",
+        "restrictions": "investigator:TSoA-Expansion-005",
         "subname": "Redistribution of Wealth",
         "text": "Permanent. Chiaki Asami deck only.\n[reaction] When you play an event, exhaust this card: Another investigator at your location gains resources equal to half the cost of the event (minimum 1, rounded up).\n\n[free] During your turn, exhaust this card: Reduce the cost of the next card you play this turn by 1.",
         "traits": "Enacted.",
@@ -851,7 +942,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 1,
         "quantity": 2,
-        "restrictions": "investigator:40005",
+        "restrictions": "investigator:TSoA-Expansion-005",
         "skill_intellect": 1,
         "skill_wild": 1,
         "skill_willpower": 1,
@@ -873,7 +964,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 2,
         "quantity": 1,
-        "restrictions": "investigator:40005",
+        "restrictions": "investigator:TSoA-Expansion-005",
         "subtype_code": "weakness",
         "text": "Peril. Hidden.\n\n<b>Revelation</b> Secretly add this card to your hand.\n<b>Forced</b> At the end of your turn: Take X damage, where X is the number of actions you spent this round. If another investigator is at your location, take 1 direct horror. Discard On Borrowed Time.",
         "traits": "Injury. Terminal.",
@@ -893,7 +984,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 12,
         "quantity": 3,
-        "restrictions": "investigator:40011",
+        "restrictions": "investigator:TSoA-Expansion-011",
         "skill_agility": 1,
         "text": "Jack Myer Deck only. Fast. Play only during your turn. Max twice per round.\n\nFamily Bonds does not count towards your maximum hand size.\nMove a non-weakness card in your hand up to 2 positions to the left or right. Draw a card. Shuffle this card into your deck.",
         "traits": "Favor. Service.",
@@ -905,19 +996,19 @@
       {
         "code": "TSoA-Expansion-013",
         "cost": 2,
-        "deck_limit": 2,
+        "deck_limit": 1,
         "faction_code": "neutral",
         "flavor": "",
         "illustrator": "",
         "name": "Prying Eyes",
         "pack_code": "TSoA_Investigators",
         "position": 13,
-        "quantity": 2,
+        "quantity": 1,
+        "restrictions": "investigator:TSoA-Expansion-011",
         "subtype_code": "weakness",
         "text": "Prying Eyes cannot be discarded.\n\nWhile Prying Eyes is in your hand, you can only play your 2 leftmost cards.\n<b>Forced</b> At the end of your turn: move Prying Eyes one position to the left.",
         "traits": "Intrusion. Blunder.",
         "type_code": "event",
-        "xp": 0,
         "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40013.jpg",
         "thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40013-thumb.jpg"
       },
@@ -933,7 +1024,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 15,
         "quantity": 1,
-        "restrictions": "investigator:40014",
+        "restrictions": "investigator:TSoA-Expansion-014",
         "skill_wild": 1,
         "skill_willpower": 2,
         "text": "William Grindel's deck only. Fast. Play when an investigator reveals a chaos token that would make them fail a skill test on a scenario card.\nCancel all revealed chaos tokens and reveal a new chaos token. The performing investigator may set their base skill value equal to your [willpower] value for the remainder of this test.",
@@ -954,7 +1045,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 16,
         "quantity": 1,
-        "restrictions": "investigator:40014",
+        "restrictions": "investigator:TSoA-Expansion-014",
         "subtype_code": "weakness",
         "text": "<b>Revelation</b> Put Cosmic Animosity into play in your threat area.\nThe first non-weakness treachery card you draw each round gains surge.\n\n[reaction] After you fail a skill test on a scenario card: Discard Cosmic Animosity.",
         "traits": "Madness.",
@@ -975,7 +1066,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 18,
         "quantity": 1,
-        "restrictions": "investigator:40017",
+        "restrictions": "investigator:TSoA-Expansion-017",
         "skill_agility": 1,
         "skill_combat": 1,
         "skill_wild": 1,
@@ -997,7 +1088,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 19,
         "quantity": 1,
-        "restrictions": "investigator:40017",
+        "restrictions": "investigator:TSoA-Expansion-017",
         "subtype_code": "weakness",
         "text": "<b>Revelation</b> Place Inevitable Fate into play in your\nthreat area.\nIt costs investigators an additional action to leave\nyour location.\n\n[action] Discard an <b><i>Ally</i></b> asset controlled by Alma Venandi: Discard Inevitable Fate. Any investigator may activate this ability.",
         "traits": "Cursed. Fated. Omen.",
@@ -1017,7 +1108,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 21,
         "quantity": 1,
-        "restrictions": "investigator:40020",
+        "restrictions": "investigator:TSoA-Expansion-020",
         "skill_wild": 1,
         "skill_willpower": 2,
         "text": "Amelia Barrett deck only.\nFor the remainder of the round, healing from player card effects may be disturbed among investigators and/or <b><i>Ally</i></b> assets at their location.\n\nHeal 2 damage and 2 horror. You may take 1 horror, then draw 1 card.",
@@ -1038,7 +1129,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 22,
         "quantity": 1,
-        "restrictions": "investigator:40020",
+        "restrictions": "investigator:TSoA-Expansion-020",
         "subtype_code": "weakness",
         "text": "<b>Revelation</b> For each <b><i>Spirit</i></b> event in your hand, either take 1 horror or discard it. Then, if you have no <b><i>Spirit</i></b> events in hand, discard the top 5 cards of your deck. Draw each weaknesses discarded this way.",
         "traits": "Madness.",
@@ -1058,7 +1149,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 24,
         "quantity": 1,
-        "restrictions": "investigator:40023",
+        "restrictions": "investigator:TSoA-Expansion-023",
         "skill_wild": 1,
         "skill_willpower": 1,
         "slot": "Hand",
@@ -1082,7 +1173,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 25,
         "quantity": 3,
-        "restrictions": "investigator:40023",
+        "restrictions": "investigator:TSoA-Expansion-023",
         "skill_willpower": 1,
         "text": "<b>Investigate</b>. You get +1 [intellect] for this investigation. If you succeed, discover a clue at a connecting location.\n\n<b>Forced</b> When A Sight to See would be discarded: Set it aside, out of play, instead.",
         "traits": "Insight.",
@@ -1102,7 +1193,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 26,
         "quantity": 1,
-        "restrictions": "investigator:40023",
+        "restrictions": "investigator:TSoA-Expansion-023",
         "subtype_code": "weakness",
         "text": "<b>Revelation</b> Put this card into play in your threat area.\n\nYou cannot play events.\n\n[action][action] Discard 2 events from your hand: Discard A World Of Solitude. Gain 1 additional action if a copy of A Sight to See was discarded this way.",
         "traits": "Madness.",
@@ -1121,7 +1212,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 28,
         "quantity": 1,
-        "restrictions": "investigator:40027",
+        "restrictions": "investigator:TSoA-Expansion-027",
         "skill_agility": 1,
         "skill_intellect": 1,
         "skill_wild": 1,
@@ -1143,7 +1234,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 29,
         "quantity": 1,
-        "restrictions": "investigator:40027",
+        "restrictions": "investigator:TSoA-Expansion-027",
         "subtype_code": "weakness",
         "text": "<b>Revelation</b> Lose 3 resources. If you have at least 7 resources remaining in your resource pool and there are at least 5 cards remaining in your deck, draw 1 card and shuffle Cheating Accusations into your deck.",
         "traits": "Blunder.",
@@ -1163,7 +1254,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 31,
         "quantity": 1,
-        "restrictions": "investigator:40030",
+        "restrictions": "investigator:TSoA-Expansion-030",
         "subname": "And out of mind.",
         "text": "John Smith deck only. Permanent. Uses (1 fragment).\n[reaction] After you resolve an encounter card: Place 1 fragment on Out of Sight.\n\n[free] Spend 2 fragments and exhaust Out of Sight: Shuffle one of you set-aside  [REDACTED] cards into the top 8 cards of the encounter deck.\n\n<b>Forced</b> When a [REDACTED] card you own would be discarded from anywhere: Set it aside, out of play, instead.",
         "traits": "[REDACTED]",
@@ -1182,7 +1273,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 32,
         "quantity": 2,
-        "restrictions": "investigator:40030",
+        "restrictions": "investigator:TSoA-Expansion-030",
         "subtype_code": "weakness",
         "text": "Surge.\n\n<b>Revelation</b> If there are no enemies in play, John Smith discovers 1 clue at their location. Otherwise, choose a Non-<b><i>Elite</i></b> enemy. Exhaust that enemy and attached Fading Existence to it.\nAttached enemy loses all keywords and gets -1 health (to a minimum of 1).\n\n<b>Forced</b> After you defeat attached enemy: Discover 1 clue at your location.",
         "traits": "Fractured. [REDACTED]",
@@ -1200,7 +1291,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 33,
         "quantity": 2,
-        "restrictions": "investigator:40030",
+        "restrictions": "investigator:TSoA-Expansion-030",
         "subtype_code": "weakness",
         "text": "Surge.\n\n<b>Revelation</b> Choose and resolve up to 2 of the following, in any order:\n-  Choose and discard from play a non-weakness treachery that is not attached to an <b><i>Elite</i></b> enemy.\n\n-  Heal 1 damage or 1 horror.\n\n-  Move to a connecting Location.",
         "traits": "Power. [REDACTED]",
@@ -1219,7 +1310,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 34,
         "quantity": 1,
-        "restrictions": "investigator:40030",
+        "restrictions": "investigator:TSoA-Expansion-030",
         "subtype_code": "weakness",
         "text": "<b>Revelation</b> Put Existential Overload into play in your threat area, with 3 rifts on it. If there are no rifts on Existential Overload discard it.\n<b>Forced</b> After an investigator draws an encounter card due to surge, remove 1 rift from this card: Draw the top card of the encounter deck. (Max once per round.)",
         "traits": "Flaw.",
@@ -1228,8 +1319,10 @@
         "thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40034-thumb.jpg"
       },
       {
+        "bonded_count": 4,
+        "bonded_to": "\"Old Man\" Simmons",
         "code": "TSoA-Expansion-036",
-        "deck_limit": 1,
+        "deck_limit": 0,
         "faction_code": "neutral",
         "flavor": "",
         "illustrator": "xx l",
@@ -1238,7 +1331,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 36,
         "quantity": 4,
-        "restrictions": "investigator:40035",
+        "restrictions": "investigator:TSoA-Expansion-035",
         "skill_wild": 2,
         "text": "Max 1 committed per skill test.\n\nIf this test is successful, the owner of this card draws 1 card.",
         "traits": "Innate.",
@@ -1258,7 +1351,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 37,
         "quantity": 1,
-        "restrictions": "investigator:40035",
+        "restrictions": "investigator:TSoA-Expansion-035",
         "subtype_code": "weakness",
         "text": "<b>Revelation</b> Put The Worst of Times into play in your threat area.\n\nCards you commit lose 1 matching icon and all effects.\n\n<b>Forced</b> After you succeed a skill test during your turn, if you commited at least 2 skills, discard The Worst of Times. Otherwise take 1 horror and shuffle The Worst of Times into your deck.",
         "traits": "Hardship.",
@@ -1277,7 +1370,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 40,
         "quantity": 1,
-        "restrictions": "investigator:40038:40039",
+        "restrictions": "investigator:TSoA-Expansion-038:TSoA-Expansion-039",
         "skill_combat": 1,
         "skill_wild": 1,
         "skill_willpower": 1,
@@ -1299,7 +1392,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 41,
         "quantity": 1,
-        "restrictions": "investigator:40038:40039",
+        "restrictions": "investigator:TSoA-Expansion-038:TSoA-Expansion-039",
         "subtype_code": "weakness",
         "text": "<b>Revelation</b> Put Abandoned by God into play in your threat area.\nCards in your play area and discard pile lose the <b><i>Firearm</i></b> and <b><i>Weapon</i></b> traits.\n\n[action] [action]: Discard Abandoned by God. Reduce this ability's action cost by 1 if John Wick was healed this round.",
         "traits": "Endtimes.",
@@ -1321,7 +1414,7 @@
         "quantity": 2,
         "skill_willpower": 1,
         "slot": "Arcane",
-        "text": "[reaction] After a skill test ends, during which the original [eldersign] token was resolved and this card is ready: Seal ([eldersign]).\n\n[reaction] When a chaos token would be revealed from the chaos bag during a skill test at your location, exhaust Beseeching Prayer: Resolve the token sealed here, as if it were just revealed from the chaos bag. Then reveal another token.",
+        "text": "[reaction] After a skill test ends, during which the original [elder_sign] token was resolved and this card is ready: Seal ([elder_sign]).\n\n[reaction] When a chaos token would be revealed from the chaos bag during a skill test at your location, exhaust Beseeching Prayer: Resolve the token sealed here, as if it were just revealed from the chaos bag. Then reveal another token.",
         "traits": "Ritual. Blessed.",
         "type_code": "asset",
         "xp": 0,
@@ -1484,7 +1577,7 @@
         "position": 50,
         "quantity": 2,
         "skill_wild": 1,
-        "text": "If this test would be successful, reveal 5 additional tokens from the chaos bag. Cancel all non-[eldersign] tokens revealed this way.",
+        "text": "If this test would be successful, reveal 5 additional tokens from the chaos bag. Cancel all non-[elder_sign] tokens revealed this way.",
         "traits": "Blessed.",
         "type_code": "skill",
         "xp": 0,
@@ -1587,7 +1680,7 @@
         "quantity": 2,
         "skill_wild": 1,
         "skill_willpower": 1,
-        "text": "If this test would be successful, reveal 10 additional tokens from the chaos bag. Cancel all non-[eldersign] tokens revealed this way. Then, if the [eldersign] token wasn't resolved this test, draw 1 card.",
+        "text": "If this test would be successful, reveal 10 additional tokens from the chaos bag. Cancel all non-[elder_sign] tokens revealed this way. Then, if the [elder_sign] token wasn't resolved this test, draw 1 card.",
         "traits": "Blessed.",
         "type_code": "skill",
         "xp": 2,
@@ -2354,7 +2447,7 @@
         "position": 91,
         "quantity": 1,
         "skill_intellect": 1,
-        "text": "Fast. Limit 1 per deck.\n[action] If Oddly Shaped Key is in your play area: <b>Investigate</b>. If a +1, +0, or [eldersign] token is revealed during this test, attach Oddly Shaped Key to your location. Otherwise, return this card to your hand. (Max 1 test per location)\n\n[action]: If Oddly Shaped Key is attached to your location, discover 1 clue from that location.",
+        "text": "Fast. Limit 1 per deck.\n[action] If Oddly Shaped Key is in your play area: <b>Investigate</b>. If a +1, +0, or [elder_sign] token is revealed during this test, attach Oddly Shaped Key to your location. Otherwise, return this card to your hand. (Max 1 test per location)\n\n[action]: If Oddly Shaped Key is attached to your location, discover 1 clue from that location.",
         "traits": "Item. Tool.",
         "type_code": "asset",
         "xp": 0,
@@ -3258,7 +3351,7 @@
         "quantity": 1,
         "skill_combat": 1,
         "skill_willpower": 2,
-        "text": "Exceptional.\n<b>Fight.</b> This attack targets the enemy in play with the highest fight and deals +4 damage. Add your [willpower] value to your skill value for this attack. If you would succeed, reveal the [eldersign] token, then resolve it.",
+        "text": "Exceptional.\n<b>Fight.</b> This attack targets the enemy in play with the highest fight and deals +4 damage. Add your [willpower] value to your skill value for this attack. If you would succeed, reveal the [elder_sign] token, then resolve it.",
         "traits": "Spell. Blessed. Summon.",
         "type_code": "event",
         "xp": 3,
@@ -3938,7 +4031,7 @@
         "pack_code": "TSoA_Player_Cards",
         "position": 167,
         "quantity": 2,
-        "text": "Max 1 committed per skill test.\n\nCommit only to a skill test you are performing.\n\nYou may commit Following the Script to any type of test.\n\nWhen this skill test would succeed, resolve the [eldersign] effect on your investigator card. Then. remove this card from the game.",
+        "text": "Max 1 committed per skill test.\n\nCommit only to a skill test you are performing.\n\nYou may commit Following the Script to any type of test.\n\nWhen this skill test would succeed, resolve the [elder_sign] effect on your investigator card. Then. remove this card from the game.",
         "traits": "Fated.",
         "type_code": "skill",
         "xp": 1,
@@ -4044,7 +4137,7 @@
         "skill_combat": 2,
         "skill_willpower": 1,
         "slot": "Hand. Arcane",
-        "text": "Increase the [eldersign] token's modifier by +1.\n\n[action] <b>Fight.</b> For this attack, you may use [willpower] instead of [combat]. You get +2 skill value for this attack. This attack deals +1 damage.\n\n[free] If an [eldersign] token was revealed this round, exhaust this card: Perform the above fight action, ignoring it's [action] cost.",
+        "text": "Increase the [elder_sign] token's modifier by +1.\n\n[action] <b>Fight.</b> For this attack, you may use [willpower] instead of [combat]. You get +2 skill value for this attack. This attack deals +1 damage.\n\n[free] If an [elder_sign] token was revealed this round, exhaust this card: Perform the above fight action, ignoring it's [action] cost.",
         "traits": "Item. Relic. Weapon. Melee. Blessed.",
         "type_code": "asset",
         "xp": 4,
@@ -4208,7 +4301,7 @@
       {
         "code": "TSoA_encounter",
         "name": "TSoA encounter",
-        "icon_url": "https://Samurai-Kyo.github.io/arkhamdb-cards/TSoA-Investigator-Expansion/set_symbol_white.png"
+        "icon_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/set_symbol_white.png"
       }
     ],
     "packs": [
@@ -4216,13 +4309,13 @@
         "code": "TSoA_Investigators",
         "name": "TSoA Investigators",
         "date_release": "2026-11-27",
-        "icon_url": "https://Samurai-Kyo.github.io/arkhamdb-cards/TSoA-Investigator-Expansion/set_symbol_white.png"
+        "icon_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/set_symbol_white.png"
       },
       {
         "code": "TSoA_Player_Cards",
         "name": "TSoA Player Cards",
         "date_release": "2025-11-12",
-        "icon_url": "https://Samurai-Kyo.github.io/arkhamdb-cards/TSoA-Investigator-Expansion/set_symbol_white.png"
+        "icon_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/set_symbol_white.png"
       }
     ]
   }
