@@ -564,10 +564,10 @@
         "text": "Reduce the difficulty of skill tests you perform while resolving revelation abilities on encounter cards by 1.\n\n[reaction] When a player card causes you draw a non-weakness encounter card: Cancel all of that card's effects and place it on the bottom of the encounter deck. Then, draw another card from the top of the encounter deck. (Limit once per round.)\n[elder_sign]: +1. Place 1 resource on Out of Sight as a fragment.",
         "traits": "[REDACTED]. Civic.",
         "type_code": "investigator",
-        "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40034.jpg",
-        "thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40034-thumb.jpg",
-        "back_image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40034b.jpg",
-        "back_thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40034b-thumb.jpg"
+        "image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40030.jpg",
+        "thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40030-thumb.jpg",
+        "back_image_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40030b.jpg",
+        "back_thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40030b-thumb.jpg"
       },
       {
         "back_flavor": "From boyhood, Elijah Simmons dreamed in impossible colors, of lost cities, whispering gods, and skies that bent the stars. His tales made others laugh, but he always knew they were more than dreams. In retirement, drawn to quiet Kingsport, sleep became stranger still. Now he meets other Elijahs, older, broken, waiting. They wear different faces, but speak with one voice: \"Stop what’s coming, or you’ll join us. Another echo in the dream.\" Haunted, Elijah wakes each night with their warning. With the wisdom of a thousand voices, he must tell his own story.",
@@ -634,7 +634,7 @@
             ]
           }
         ],
-        "deck_requirements": "size:30, card:TSoA-Expansion-037, random:subtype:basicweakness",
+        "deck_requirements": "size:30, card:TSoA-Expansion-036, card:TSoA-Expansion-037, random:subtype:basicweakness",
         "double_sided": true,
         "faction_code": "survivor",
         "flavor": "\"Now this takes me back.\"",
@@ -827,11 +827,9 @@
         "thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40002-thumb.jpg"
       },
       {
-        "bonded_count": 1,
-        "bonded_to": "Burning Ambition",
         "code": "TSoA-Expansion-003",
         "cost": null,
-        "deck_limit": 1,
+        "deck_limit": 0,
         "faction_code": "neutral",
         "flavor": "\"...What it takes an ordinary man thirty years to do.\"",
         "illustrator": "Ikegami Ryoichi",
@@ -879,6 +877,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 6,
         "quantity": 1,
+		"permanent": true,
         "restrictions": "investigator:TSoA-Expansion-005",
         "subname": "Delegation",
         "text": "Permanent. Chiaki Asami deck only.\n[reaction] When you would discover 1 or more clues at your location, exhaust this card: Another investigator discovers that many clues at their location instead.\n\n[free] During your turn, if you played a <b><i>Insight</i></b> event this round, exhaust this card: Take an <b>Investigate</b> action.",
@@ -900,6 +899,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 7,
         "quantity": 1,
+		"permanent": true,
         "restrictions": "investigator:TSoA-Expansion-005",
         "subname": "Open Door",
         "text": "Permanent. Chiaki Asami deck only.\n[reaction] When an investigator at your location would play an <b><i>Insight</i></b> or <b><i>Favor</i></b> card during their turn, exhaust this card: It gains fast.\n\n[free] During your turn, exhaust this card: Draw 1 card.",
@@ -921,6 +921,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 8,
         "quantity": 1,
+		"permanent": true,
         "restrictions": "investigator:TSoA-Expansion-005",
         "subname": "Redistribution of Wealth",
         "text": "Permanent. Chiaki Asami deck only.\n[reaction] When you play an event, exhaust this card: Another investigator at your location gains resources equal to half the cost of the event (minimum 1, rounded up).\n\n[free] During your turn, exhaust this card: Reduce the cost of the next card you play this turn by 1.",
@@ -1254,6 +1255,7 @@
         "pack_code": "TSoA_Investigators",
         "position": 31,
         "quantity": 1,
+		"permanent": true,
         "restrictions": "investigator:TSoA-Expansion-030",
         "subname": "And out of mind.",
         "text": "John Smith deck only. Permanent. Uses (1 fragment).\n[reaction] After you resolve an encounter card: Place 1 fragment on Out of Sight.\n\n[free] Spend 2 fragments and exhaust Out of Sight: Shuffle one of you set-aside  [REDACTED] cards into the top 8 cards of the encounter deck.\n\n<b>Forced</b> When a [REDACTED] card you own would be discarded from anywhere: Set it aside, out of play, instead.",
@@ -1319,8 +1321,6 @@
         "thumbnail_url": "https://samurai-kyo.github.io/TSoA-arkham-build/player-cards/card-images/40034-thumb.jpg"
       },
       {
-        "bonded_count": 4,
-        "bonded_to": "\"Old Man\" Simmons",
         "code": "TSoA-Expansion-036",
         "deck_limit": 0,
         "faction_code": "neutral",
@@ -2202,7 +2202,8 @@
       {
         "code": "TSoA-Expansion-080",
         "cost": 3,
-        "deck_limit": 2,
+        "deck_limit": 1,
+		"exceptional": true,
         "faction_code": "seeker",
         "flavor": "",
         "illustrator": "luisapreissler",
@@ -4147,7 +4148,8 @@
       {
         "code": "TSoA-Expansion-173",
         "cost": 2,
-        "deck_limit": 2,
+        "deck_limit": 1,
+		"exceptional": true,
         "faction2_code": "mystic",
         "faction_code": "rogue",
         "flavor": "",
